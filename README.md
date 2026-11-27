@@ -2,9 +2,9 @@
 > Where I archive and collect all sorts of sources for my DAE research project
 
 
-## Non-Personal Media:
+## [Non-Personal Media](https://www.cosmos.so/besuis/personalresearchjournal)
 
-You can check all resources I find on the interwebs on [my Cosmos collection](https://www.cosmos.so/besuis/personalresearchjournal)
+You can check all resources I find on the interwebs on cosmos.
 
 ## The Topic/Field I am investigating is: 
 
