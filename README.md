@@ -1,7 +1,13 @@
 > My Personal Research Journal  
 > Where I archive and collect all sorts of sources for my DAE research project
 
+
+## Non-Personal Media:
+
+You can check all resources I find on the interwebs on [my Cosmos collection](https://www.cosmos.so/besuis/personalresearchjournal)
+
 ## The Topic/Field I am investigating is: 
+
 - Sustainable Fashion Design 
 - Agency for Emerging and Independent Fashion Designers
 
