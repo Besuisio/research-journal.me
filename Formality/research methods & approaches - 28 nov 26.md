@@ -28,7 +28,6 @@ Tools:
 
 I want to use expression and a quick witted mindset to create something tangible with leftover plastics and fabrics. The goal for now make something possible with the material I have around me.
 
-
 Tools:
 - Iron
 - Plastic
