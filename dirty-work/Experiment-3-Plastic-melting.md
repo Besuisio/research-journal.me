@@ -15,11 +15,14 @@
 
 Two pieces of fabric joined together in a classical flat felt seam method, using melted plastic.
 
+Once it cooled, the seam felt really flexible when I bent it, but still still sturdy enough to withhold any tucking and pulling. It's quite an impressive result.
+
 And new understanding of possible ways to use scrap material
 
 A recorded process of prepping and joining the frabics
 
 ## Take-away
+
 
 This was an expression and experiment I have been eager to try out for a while now. To see it come to fruition is satisfying to see.
 
@@ -27,6 +30,7 @@ Scaling this process up makes me rather worried.
 
 To respond with more tests seems like the natural thing to do
 
+> Afterthought, perhaps I could try out different plastics in the next experiments…
 
 ## Appendix
 
