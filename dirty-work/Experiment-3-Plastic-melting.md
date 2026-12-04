@@ -13,7 +13,9 @@
 
 ## Results
 
-Two pieces of fabric joined together in a classical flat felt seam method, using melted plastic.
+First attempt: side by side join, it failed to pass the hand tug test. Join broke after around three pulls and plastic peeled off easily.
+
+Second attempt: Two pieces of fabric joined together in a classical flat felt seam method, using melted plastic.
 
 Once it cooled, the seam felt really flexible when I bent it, but still still sturdy enough to withhold any tucking and pulling. It's quite an impressive result.
 
