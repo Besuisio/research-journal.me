@@ -37,7 +37,7 @@ I have two participants doing auditions for the project:
 1. An introspective approach researching fashion material exploration and creation.
 2. A more critical and social look on agency of fashion designer within a large ecosystem of the fashion industry.
 
-### The Script / The Approach
+### The program / The Approach
 
 1. Show Auditions poster
 2. Show and talk through Audition candidates
